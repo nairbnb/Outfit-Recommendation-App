@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">CapstoneProject</string>
+
+    <string-array name="category_array">
+        <item>Outerwear</item>
+        <item>Tops</item>
+        <item>Bottoms</item>
+        <item>Accessories</item>
+    </string-array>
+
+    <!-- Units for the Spinner in the search bar -->
+    <string-array name="units_array">
+        <item>Metric (°C)</item>
+        <item>Imperial (°F)</item>
+    </string-array>
+
+    <!-- OpenWeather API key (used in MainActivity + AdvancedWeatherActivity) -->
+    <string name="openweather_api_key">c582ef39c5a7d24cf74a3962558afe08</string>
+
+</resources>

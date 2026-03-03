@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/text_about_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Clothes Recommendation Based on Weather"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/text_about_team"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Team Members: Grayson &amp; Brian"
+            android:textSize="16sp"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            android:id="@+id/text_about_description"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="This app pulls real-time weather data and recommends clothing based on the temperature and conditions. Users can manage a personal wardrobe, save favorite cities, and quickly see what to wear for the day."
+            android:textSize="16sp"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            android:id="@+id/text_about_features"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Key features:\n• Current weather details (temp, feels-like, humidity, description)\n• Outfit recommendations using a warmth system\n• Editable wardrobe with categories and warmth levels\n• Saved cities with quick access\n• Weather units in °C or °F"
+            android:textSize="16sp"
+            android:layout_marginBottom="24dp" />
+
+        <Button
+            android:id="@+id/button_back_home"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Back"
+            android:paddingHorizontal="24dp"
+            android:paddingVertical="8dp" />
+
+    </LinearLayout>
+</ScrollView>
